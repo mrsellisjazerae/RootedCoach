@@ -1,11 +1,9 @@
-:root{
-  --sage:#6b8f71; --orange:#c65d2e; --gold:#d4af37; --border:#ddd;
-}
-body{font-family:sans-serif;background:#eef4ef;margin:0;color:#222;}
-.topbar{background:#fff;border-bottom:1px solid var(--border);padding:8px;display:flex;justify-content:space-between;align-items:center;}
-.logo{color:var(--gold);}
-.tab{display:none;padding:16px;}
-.tab.active{display:block;}
-textarea{width:100%;padding:8px;border:1px solid var(--border);border-radius:8px;}
-.primary{background:var(--sage);color:#fff;padding:8px 12px;border:none;border-radius:8px;cursor:pointer;margin-top:8px;}
-.nudge{margin-top:6px;padding:6px;background:#fff8e1;border-left:4px solid var(--gold);}
+body{font-family:'Poppins',sans-serif;background:#eef4ef;margin:0}
+.topbar{background:#fff;padding:10px;display:flex;justify-content:space-between}
+.brand{font-family:'Playfair Display',serif;color:#6b8f71;text-decoration:none;font-weight:700}
+.nav-link{margin:0 6px;text-decoration:none;color:#c65d2e;font-weight:600}
+.card{background:#fff;border-radius:16px;padding:16px;margin:12px;box-shadow:0 4px 12px rgba(0,0,0,.1)}
+.primary{background:#c65d2e;color:#fff;padding:10px 16px;border:none;border-radius:10px;cursor:pointer}
+.affirmation{font-family:'Playfair Display',serif;font-size:24px;color:#2e4636;margin:20px}
+.center{text-align:center}
+#sparkleCanvas{position:absolute;top:0;left:0;pointer-events:none}

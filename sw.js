@@ -1,2 +1,1 @@
-self.addEventListener('install',e=>{e.waitUntil(caches.open('rc').then(c=>c.addAll(['./','./index.html','./styles.css','./app.js'])))});
-self.addEventListener('fetch',e=>{e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))});
+self.addEventListener('install',e=>{e.waitUntil(caches.open('dl').then(c=>c.addAll(['./','./index.html','./affirmations.html','./quiz.html','./styles.css','./app.js','./affirmations.js','./quiz.js'])))});self.addEventListener('fetch',e=>{e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))})

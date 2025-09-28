@@ -1,0 +1,1 @@
+document.getElementById('quizForm').addEventListener('submit',e=>{e.preventDefault();const v=new FormData(e.target).get('q1');let r='';if(v==='child'){r='<div class=card>🌱 Focus Inner Child: nurture & play</div>';}else{r='<div class=card>🌑 Focus Shadow Work: honesty & integration</div>';}document.getElementById('quizResult').innerHTML=r;});
